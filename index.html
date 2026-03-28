@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunnyCheats - Лучшие кряки только тут</title>
+    
+    <!-- SEO -->
+    <meta name="description" content="FunnyCheats - MemeZida, RobloxInjector, Skeet, Nymphis Beta и другие кряки">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAz0lEQVR4AcXBsU0EQQyF0e+NDhIooQAaooFWSGmAGqgAGiCKgg4QgcgIZhB+SBwcnVnmeN4+HyIQABCAAAQgAAEIQIBt2ziSCCLxSwRziwgkEohAAskHImARiUQkEolIJBKJRGISgUQCCQkSkEQCkQwkE4hEIpFIJBKJRCKRSMxEIpFIJBKJRCKRmIlEIpFIJBKJRCKRhEQCkQwkE4hEIpFIJBKJRCKRSMxEIpFIJBKJRCKRmEQgkUAigUQCEhKJRCKRSCQSiUQikZhEIJFITP6FwQ8Y89v0v2oUzwAAAABJRU5ErkJggg==">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== ОБНУЛЕНИЕ ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a0b2e 100%);
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
+
+        /* ===== АНИМИРОВАННЫЙ ФОН ===== */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .gradient-circle {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.25;
+            animation: pulse 10s infinite;
+        }
+
+        .circle1 {
+            width: 600px;
+            height: 600px;
+            background: #c084fc;
+            top: -200px;
+            right: -200px;
+            animation-delay: 0s;
+        }
+
+        .circle2 {
+            width: 700px;
+            height: 700px;
+            background: #a855f7;
+            bottom: -300px;
+            left: -200px;
+            animation-delay: 3s;
+        }
+
+        .circle3 {
+            width: 500px;
+            height: 500px;
+            background: #7e22ce;
+            top: 40%;
+            left: 30%;
+            animation-delay: 6s;
+        }
+
+        .circle4 {
+            width: 400px;
+            height: 400px;
+            background: #9333ea;
+            top: 60%;
+            right: 20%;
+            animation-delay: 9s;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1) translate(0, 0);
+                opacity: 0.25;
+            }
+            33% {
+                transform: scale(1.2) translate(30px, -30px);
+                opacity: 0.35;
+            }
+            66% {
+                transform: scale(0.9) translate(-20px, 20px);
+                opacity: 0.2;
+            }
+        }
+
+        /* ===== ПРЕЛОАДЕР ===== */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a0b2e 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .preloader-content {
+            text-align: center;
+            max-width: 500px;
+            padding: 40px;
+            background: rgba(26, 11, 46, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .preloader-logo {
+            font-size: 48px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(45deg, #fff, #c084fc, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            animation: glow 3s infinite;
+        }
+
+        .preloader-subtitle {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+
+        .preloader-password {
+            background: rgba(168, 85, 247, 0.1);
+            border: 1px dashed #c084fc;
+            border-radius: 50px;
+            padding: 12px 20px;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        .preloader-password span {
+            font-family: 'Montserrat', monospace;
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(45deg, #c084fc, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 3px;
+        }
+
+        .preloader-password small {
+            display: block;
+            color: #94a3b8;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .preloader-progress {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #c084fc, #a855f7, #7e22ce);
+            background-size: 200% 100%;
+            animation: gradientMove 2s infinite;
+            transition: width 0.3s ease;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .preloader-status {
+            color: #cbd5e1;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .preloader-tip {
+            color: #94a3b8;
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        /* ===== ОСНОВНОЙ КОНТЕЙНЕР ===== */
+        .main-content {
+            opacity: 0;
+            transition: opacity 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .main-content.visible {
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* ===== ШАПКА ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(26, 11, 46, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(45deg, #fff, #c084fc, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+            position: relative;
+        }
+
+        .logo::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, #c084fc, #a855f7, transparent);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-link:hover {
+            color: #c084fc;
+        }
+
+        .nav-link.active {
+            color: #c084fc;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, #c084fc, #a855f7);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* ===== ГЕРОЙ ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding: 100px 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            background: rgba(26, 11, 46, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 40px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-title {
+            font-size: 100px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            background: linear-gradient(45deg, #fff, #c084fc, #a855f7, #7e22ce);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 300% 300%;
+            animation: gradientShift 8s infinite;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero-password {
+            display: inline-block;
+            background: rgba(168, 85, 247, 0.15);
+            border: 2px dashed #c084fc;
+            border-radius: 50px;
+            padding: 15px 30px;
+            margin: 20px 0;
+        }
+
+        .hero-password span {
+            font-size: 32px;
+            font-weight: 800;
+            font-family: monospace;
+            color: #c084fc;
+            letter-spacing: 5px;
+        }
+
+        .hero-password small {
+            display: block;
+            color: #94a3b8;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 40px;
+        }
+
+        .stat-item {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(168, 85, 247, 0.2);
+            transition: all 0.3s;
+            min-width: 120px;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+            border-color: #c084fc;
+            box-shadow: 0 10px 20px rgba(168, 85, 247, 0.2);
+        }
+
+        .stat-number {
+            font-size: 42px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            color: #c084fc;
+            display: block;
+        }
+
+        .stat-label {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* ===== КАТЕГОРИИ ===== */
+        .categories-quick {
+            padding: 50px 0;
+        }
+
+        .quick-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .quick-item {
+            background: rgba(26, 11, 46, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 1px solid rgba(168, 85, 247, 0.3);
+        }
+
+        .quick-item:hover {
+            background: linear-gradient(135deg, #c084fc, #a855f7);
+            transform: translateY(-2px);
+            border-color: transparent;
+            box-shadow: 0 5px 15px rgba(168, 85, 247, 0.4);
+        }
+
+        /* ===== СЕКЦИИ ЧИТОВ ===== */
+        .cheats-section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            color: #fff;
+        }
+
+        .section-badge {
+            background: linear-gradient(135deg, #c084fc, #a855f7);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .cheats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .cheat-card {
+            background: rgba(26, 11, 46, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(168, 85, 247, 0.2);
+            border-radius: 20px;
+            padding: 25px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cheat-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #c084fc, #a855f7, #7e22ce);
+            border-radius: 20px;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .cheat-card:hover::before {
+            opacity: 0.3;
+        }
+
+        .cheat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cheat-card.large {
+            grid-column: 1 / -1;
+        }
+
+        .cheat-header {
+            margin-bottom: 15px;
+        }
+
+        .cheat-game {
+            font-size: 14px;
+            color: #c084fc;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .cheat-title {
+            font-size: 26px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .cheat-description {
+            color: #94a3b8;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .cheat-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .feature-tag {
+            background: rgba(168, 85, 247, 0.1);
+            color: #c084fc;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            border: 1px solid rgba(168, 85, 247, 0.3);
+        }
+
+        .cheat-meta {
+            display: flex;
+            justify-content: space-between;
+            color: #94a3b8;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .cheat-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cheat-status {
+            font-size: 14px;
+            font-weight: 600;
+            color: #10b981;
+        }
+
+        .cheat-download {
+            background: linear-gradient(135deg, #c084fc, #a855f7);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cheat-download:hover {
+            background: linear-gradient(135deg, #a855f7, #7e22ce);
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(168, 85, 247, 0.4);
+        }
+
+        /* ===== ТАБЛИЦА ===== */
+        .all-cheats {
+            padding: 80px 0;
+        }
+
+        .cheats-table {
+            background: rgba(26, 11, 46, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        .table-header {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1.5fr 1fr 0.5fr;
+            padding: 20px;
+            background: rgba(168, 85, 247, 0.1);
+            font-weight: 600;
+            color: #cbd5e1;
+            border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        .table-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1.5fr 1fr 0.5fr;
+            padding: 15px 20px;
+            border-bottom: 1px solid rgba(168, 85, 247, 0.1);
+            align-items: center;
+        }
+
+        .table-row:hover {
+            background: rgba(168, 85, 247, 0.05);
+        }
+
+        .table-row strong {
+            color: #fff;
+        }
+
+        .status-badge {
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            background: rgba(16, 185, 129, 0.2);
+            color: #10b981;
+            display: inline-block;
+        }
+
+        .table-download {
+            background: none;
+            border: none;
+            color: #c084fc;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .table-download:hover {
+            transform: scale(1.2);
+            color: #a855f7;
+        }
+
+        /* ===== ПОДВАЛ ===== */
+        .footer {
+            background: rgba(10, 10, 15, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 60px 0 20px;
+            border-top: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 28px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(45deg, #fff, #c084fc, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+        }
+
+        .footer-info p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .footer-links h4 {
+            color: #fff;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #c084fc;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(168, 85, 247, 0.1);
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* ===== АДАПТИВНОСТЬ ===== */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 70px;
+            }
+            
+            .cheats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background: rgba(26, 11, 46, 0.98);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                transition: left 0.3s;
+                z-index: 999;
+                gap: 20px;
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .hero-title {
+                font-size: 45px;
+            }
+            
+            .hero-password span {
+                font-size: 24px;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+            }
+            
+            .stat-item {
+                width: 100%;
+                max-width: 200px;
+            }
+            
+            .cheats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .quick-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .quick-item {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .table-header, .table-row {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            
+            .table-header {
+                display: none;
+            }
+            
+            .table-row {
+                text-align: center;
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="gradient-circle circle1"></div>
+        <div class="gradient-circle circle2"></div>
+        <div class="gradient-circle circle3"></div>
+        <div class="gradient-circle circle4"></div>
+    </div>
+
+    <!-- Прелоадер -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">FunnyCheats</div>
+            <div class="preloader-subtitle">Лучшие кряки только тут</div>
+            <div class="preloader-password">
+                <span>FunnyCheats</span>
+                <small>пароль для всех архивов</small>
+            </div>
+            <div class="preloader-progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="preloader-status" id="preloaderStatus">Загрузка читов...</div>
+            <div class="preloader-tip" id="randomTip"></div>
+        </div>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="main-content" id="mainContent">
+        <!-- Шапка -->
+        <header class="header">
+            <nav class="nav container">
+                <div class="logo">FunnyCheats</div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#RustMe" class="nav-link">RustMe</a></li>
+                    <li><a href="#cs" class="nav-link">CS:GO/CS2</a></li>
+                    <li><a href="#minecraft" class="nav-link">Minecraft</a></li>
+                    <li><a href="#roblox" class="nav-link">Roblox</a></li>
+                    <li><a href="#launchers" class="nav-link">Лаунчеры</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </nav>
+        </header>
+
+        <!-- Главный экран -->
+        <section id="home" class="hero">
+            <div class="hero-content container">
+                <h1 class="hero-title">FunnyCheats</h1>
+                <div class="hero-password" onclick="copyPassword()">
+                    <span>FunnyCheats</span>
+                    <small>пароль для всех архивов (нажми чтобы скопировать)</small>
+                </div>
+                <p class="hero-description">Коллекция рабочих читов для RustMe, CS:GO, CS2, Minecraft, Roblox и других игр</p>
+                <div class="hero-stats">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Категории быстрый доступ -->
+        <section class="categories-quick">
+            <div class="container">
+                <div class="quick-grid">
+                    <a href="#RustMe" class="quick-item">RustMe</a>
+                    <a href="#cs" class="quick-item">CS:GO/CS2</a>
+                    <a href="#minecraft" class="quick-item">Minecraft</a>
+                    <a href="#roblox" class="quick-item">Roblox</a>
+                    <a href="#launchers" class="quick-item">Лаунчеры</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RustMe читы -->
+        <section id="RustMe" class="cheats-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">RustMe читы</h2>
+                    <span class="section-badge">2 чита</span>
+                </div>
+                <div class="cheats-grid">
+                    <div class="cheat-card">
+                        <div class="cheat-header">
+                            <span class="cheat-game">RustMe</span>
+                        </div>
+                        <h3 class="cheat-title">MemeZida</h3>
+                        <p class="cheat-description">Кряк чита RustMeme. ESP, Aimbot, No Recoil.</p>
+                        <div class="cheat-meta">
+                            <span>v2.4.1</span>
+                            <span>15.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="MemeZida">Скачать</button>
+                        </div>
+                    </div>
+
+                    <div class="cheat-card">
+                        <div class="cheat-header">
+                            <span class="cheat-game">RustMe</span>
+                        </div>
+                        <h3 class="cheat-title">Nymphis Beta</h3>
+                        <p class="cheat-description">Чит на RustMeme бета версия.</p>
+                        <div class="cheat-meta">
+                            <span>Beta 0.9</span>
+                            <span>17.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="Nymphis Beta">Скачать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CS:GO/CS2 читы -->
+        <section id="cs" class="cheats-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">CS:GO / CS2 читы</h2>
+                    <span class="section-badge">2 чита</span>
+                </div>
+                <div class="cheats-grid">
+                    <div class="cheat-card">
+                        <div class="cheat-header">
+                            <span class="cheat-game">CS:GO</span>
+                        </div>
+                        <h3 class="cheat-title">Skeet</h3>
+                        <p class="cheat-description">Кряк популярного чита.</p>
+                        <div class="cheat-meta">
+                            <span>v3.2</span>
+                            <span>16.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="Skeet">Скачать</button>
+                        </div>
+                    </div>
+
+                    <div class="cheat-card">
+                        <div class="cheat-header">
+                            <span class="cheat-game">CS2</span>
+                        </div>
+                        <h3 class="cheat-title">NixWareCrack</h3>
+                        <p class="cheat-description">Чит на CS2 кряк.</p>
+                        <div class="cheat-meta">
+                            <span>v1.7.2</span>
+                            <span>17.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="NixWareCrack">Скачать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minecraft раздел -->
+        <section id="minecraft" class="cheats-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Minecraft читы</h2>
+                    <span class="section-badge">1 лаунчер</span>
+                </div>
+                <div class="cheats-grid">
+                    <div class="cheat-card large">
+                        <div class="cheat-header">
+                            <span class="cheat-game">Minecraft</span>
+                        </div>
+                        <h3 class="cheat-title">NewLauncher</h3>
+                        <p class="cheat-description">Лаунчер с многими читами для Minecraft.</p>
+                        <div class="cheat-features">
+                            <span class="feature-tag">Celestial</span>
+                            <span class="feature-tag">Excellent</span>
+                            <span class="feature-tag">Expensive</span>
+                            <span class="feature-tag">VenusWare</span>
+                            <span class="feature-tag">Zenith</span>
+                        </div>
+                        <div class="cheat-meta">
+                            <span>v4.2.5</span>
+                            <span>17.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="NewLauncher">Скачать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roblox раздел -->
+        <section id="roblox" class="cheats-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Roblox инжекторы</h2>
+                    <span class="section-badge">2 инжектора</span>
+                </div>
+                <div class="cheats-grid">
+                    <div class="cheat-card">
+                        <div class="cheat-header">
+                            <span class="cheat-game">Roblox</span>
+                        </div>
+                        <h3 class="cheat-title">RobloxInjector</h3>
+                        <p class="cheat-description">Самодельный инжектор.</p>
+                        <div class="cheat-meta">
+                            <span>v1.0.5</span>
+                            <span>16.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="RobloxInjector">Скачать</button>
+                        </div>
+                    </div>
+
+                    <div class="cheat-card">
+                        <div class="cheat-header">
+                            <span class="cheat-game">Roblox</span>
+                        </div>
+                        <h3 class="cheat-title">Xeno-v1.3.25b</h3>
+                        <p class="cheat-description">Инжектор со старым видом.</p>
+                        <div class="cheat-meta">
+                            <span>v1.3.25b</span>
+                            <span>14.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="Xeno-v1.3.25b">Скачать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Лаунчеры -->
+        <section id="launchers" class="cheats-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Универсальные лаунчеры</h2>
+                    <span class="section-badge">1 лаунчер</span>
+                </div>
+                <div class="cheats-grid">
+                    <div class="cheat-card large">
+                        <div class="cheat-header">
+                            <span class="cheat-game">Multi-game</span>
+                        </div>
+                        <h3 class="cheat-title">ExLoader</h3>
+                        <p class="cheat-description">Лаунчер для многих игр.</p>
+                        <div class="cheat-features">
+                            <span class="feature-tag">RustMe</span>
+                            <span class="feature-tag">CS2</span>
+                            <span class="feature-tag">Apex</span>
+                            <span class="feature-tag">PUBG</span>
+                            <span class="feature-tag">Fortnite</span>
+                            <span class="feature-tag">+15</span>
+                        </div>
+                        <div class="cheat-meta">
+                            <span>v3.7.2</span>
+                            <span>17.03.2024</span>
+                        </div>
+                        <div class="cheat-footer">
+                            <span class="cheat-status">Работает</span>
+                            <button class="cheat-download" data-cheat="ExLoader">Скачать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Все читы одним списком -->
+        <section class="all-cheats">
+            <div class="container">
+                <h2 class="section-title">Все читы одним списком</h2>
+                <div class="cheats-table">
+                    <div class="table-header">
+                        <span>Название</span>
+                        <span>Игра</span>
+                        <span>Тип</span>
+                        <span>Статус</span>
+                        <span></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>MemeZida</strong></span>
+                        <span>RustMe</span>
+                        <span>Кряк чита</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="MemeZida">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>Nymphis Beta</strong></span>
+                        <span>RustMe</span>
+                        <span>Бета чит</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="Nymphis Beta">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>Skeet</strong></span>
+                        <span>CS:GO</span>
+                        <span>Кряк чита</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="Skeet">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>NixWareCrack</strong></span>
+                        <span>CS2</span>
+                        <span>Кряк</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="NixWareCrack">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>NewLauncher</strong></span>
+                        <span>Minecraft</span>
+                        <span>Лаунчер</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="NewLauncher">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>RobloxInjector</strong></span>
+                        <span>Roblox</span>
+                        <span>Инжектор</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="RobloxInjector">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>Xeno-v1.3.25b</strong></span>
+                        <span>Roblox</span>
+                        <span>Инжектор</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="Xeno-v1.3.25b">⬇️</button></span>
+                    </div>
+                    <div class="table-row">
+                        <span><strong>ExLoader</strong></span>
+                        <span>Multi</span>
+                        <span>Лаунчер</span>
+                        <span><span class="status-badge">Работает</span></span>
+                        <span><button class="table-download" data-cheat="ExLoader">⬇️</button></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Подвал -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <div class="footer-logo">FunnyCheats</div>
+                        <p>Лучшие кряки только тут. Рабочие читы для популярных игр.</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Категории</h4>
+                        <ul>
+                            <li><a href="#RustMe">RustMe читы</a></li>
+                            <li><a href="#cs">CS:GO/CS2 читы</a></li>
+                            <li><a href="#minecraft">Minecraft</a></li>
+                            <li><a href="#roblox">Roblox</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="#">Как установить</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2024 FunnyCheats - Лучшие кряки только тут</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const preloader = document.getElementById('preloader');
+            const mainContent = document.getElementById('mainContent');
+            const progressBar = document.getElementById('progressBar');
+            const preloaderStatus = document.getElementById('preloaderStatus');
+            const randomTip = document.getElementById('randomTip');
+            
+            const statuses = ['Загрузка читов...', 'Проверка файлов...', 'Подключение к серверу...', 'Обновление базы...', 'Почти готово...'];
+            const tips = ['Пароль: FunnyCheats', 'MemeZida - чит на RustMe', 'ExLoader - более 20 игр', 'Skeet - чит на CS:GO'];
+            
+            // ОБНОВЛЕННЫЕ ССЫЛКИ
+            window.downloadLinks = {
+                'MemeZida': 'https://disk.yandex.ru/d/odXJXNpcL1gvMg',
+                'Nymphis Beta': 'https://disk.yandex.ru/d/sF9iJz581tpEGg',
+                'Skeet': 'https://disk.yandex.ru/d/IMGj5EQEdeepfA',
+                'NixWareCrack': 'https://disk.yandex.ru/d/1h9RjNEXTs1vqw',
+                'NewLauncher': 'https://disk.yandex.ru/d/_g1_MmTt9O4dwg',
+                'RobloxInjector': 'https://disk.yandex.ru/d/CuRvVzXcupsapA',
+                'Xeno-v1.3.25b': 'https://disk.yandex.ru/d/NjmaQr_sKixQFw',
+                'ExLoader': 'https://disk.yandex.ru/d/XxJtmfDe7SbNIA'
+            };
+            
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 15;
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        preloader.classList.add('hidden');
+                        mainContent.classList.add('visible');
+                    }, 500);
+                }
+                progressBar.style.width = progress + '%';
+                if (progress < 30) preloaderStatus.textContent = statuses[0];
+                else if (progress < 50) preloaderStatus.textContent = statuses[1];
+                else if (progress < 70) preloaderStatus.textContent = statuses[2];
+                else if (progress < 90) preloaderStatus.textContent = statuses[3];
+                else preloaderStatus.textContent = statuses[4];
+                if (Math.random() > 0.7) randomTip.textContent = tips[Math.floor(Math.random() * tips.length)];
+            }, 200);
+            
+            const menuToggle = document.getElementById('menuToggle');
+            const navMenu = document.getElementById('navMenu');
+            menuToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
+            document.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', () => navMenu.classList.remove('active')));
+            
+            const sections = document.querySelectorAll('section[id]');
+            function highlightNav() {
+                const scrollY = window.pageYOffset;
+                sections.forEach(section => {
+                    const sectionHeight = section.offsetHeight;
+                    const sectionTop = section.offsetTop - 100;
+                    const sectionId = section.getAttribute('id');
+                    if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                        document.querySelector('.nav-link[href*=' + sectionId + ']')?.classList.add('active');
+                    } else {
+                        document.querySelector('.nav-link[href*=' + sectionId + ']')?.classList.remove('active');
+                    }
+                });
+            }
+            window.addEventListener('scroll', highlightNav);
+            
+            function handleDownload(cheatName) {
+                return function(e) {
+                    e.preventDefault();
+                    const link = window.downloadLinks[cheatName];
+                    if (link) window.location.href = link;
+                    else alert('Ссылка временно недоступна');
+                };
+            }
+            document.querySelectorAll('.cheat-download, .table-download').forEach(btn => {
+                const cheatName = btn.getAttribute('data-cheat');
+                if (cheatName && window.downloadLinks[cheatName]) btn.addEventListener('click', handleDownload(cheatName));
+            });
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
+        });
+        
+        function copyPassword() {
+            const password = 'FunnyCheats';
+            navigator.clipboard.writeText(password).then(() => alert('Пароль скопирован: ' + password)).catch(() => alert('Пароль: ' + password));
+        }
+    </script>
+</body>
+</html>

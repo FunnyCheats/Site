@@ -1,0 +1,838 @@
+/* ===== ОБНУЛЕНИЕ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Playfair Display', 'Montserrat', sans-serif;
+    background: #0a0a0f;
+    color: #fff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ===== ПРЕЛОАДЕР ===== */
+.preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a0b2e 0%, #2d1b4a 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.preloader-content {
+    text-align: center;
+    max-width: 500px;
+    padding: 0 20px;
+}
+
+.preloader-logo {
+    font-size: 48px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(45deg, #c084fc, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.preloader-subtitle {
+    font-size: 18px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.preloader-progress {
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #c084fc, #a855f7);
+    transition: width 0.3s ease;
+}
+
+.preloader-status {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.preloader-tip {
+    color: #94a3b8;
+    font-size: 13px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== АНИМИРОВАННЫЙ ФОН ===== */
+.particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.particle {
+    position: absolute;
+    background: linear-gradient(45deg, #c084fc, #a855f7);
+    border-radius: 50%;
+    opacity: 0.15;
+    filter: blur(5px);
+    animation: float 20s infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) translateX(0);
+    }
+    25% {
+        transform: translateY(-20px) translateX(10px);
+    }
+    50% {
+        transform: translateY(20px) translateX(-10px);
+    }
+    75% {
+        transform: translateY(-10px) translateX(20px);
+    }
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+.main-content {
+    opacity: 0;
+    transition: opacity 1s ease;
+    position: relative;
+}
+
+.main-content.visible {
+    opacity: 1;
+}
+
+/* ===== ШАПКА ===== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(26, 11, 46, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(45deg, #c084fc, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #fc8484;
+}
+
+.nav-link.active {
+    color: #c084fc;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #c084fc, #a855f7);
+}
+
+.download-link {
+    background: linear-gradient(135deg, #c084fc, #a855f7);
+    padding: 8px 20px;
+    border-radius: 50px;
+    color: white !important;
+}
+
+.download-link:hover {
+    background: linear-gradient(135deg, #a855f7, #7e22ce);
+    color: white !important;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* ===== ГЕРОЙ С АНИМАЦИЕЙ ===== */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0a0a0f 0%, #1a0b2e 100%);
+    overflow: hidden;
+}
+
+.animated-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.gradient-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    animation: pulse 8s infinite;
+}
+
+.circle1 {
+    width: 500px;
+    height: 500px;
+    background: #fc8484;
+    top: -100px;
+    right: -100px;
+    animation-delay: 0s;
+}
+
+.circle2 {
+    width: 600px;
+    height: 600px;
+    background: #f75555;
+    bottom: -200px;
+    left: -200px;
+    animation-delay: 2s;
+}
+
+.circle3 {
+    width: 400px;
+    height: 400px;
+    background: #ce2222;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-delay: 4s;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.3;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.5;
+    }
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 30% 50%, rgba(192, 132, 252, 0.1) 0%, transparent 50%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 100px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    background: linear-gradient(45deg, #fff, #c084fc, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: titleGlow 3s infinite;
+}
+
+@keyframes titleGlow {
+    0%, 100% {
+        text-shadow: 0 0 20px rgba(192, 132, 252, 0.3);
+    }
+    50% {
+        text-shadow: 0 0 40px rgba(168, 85, 247, 0.5);
+    }
+}
+
+.hero-subtitle {
+    font-size: 28px;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(45deg, #c084fc, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #cbd5e1;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 42px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(45deg, #c084fc, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: block;
+}
+
+.stat-label {
+    color: #94a3b8;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== КАТЕГОРИИ БЫСТРЫЙ ДОСТУП ===== */
+.categories-quick {
+    padding: 50px 0;
+    background: #0f0b1a;
+}
+
+.quick-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.quick-item {
+    background: rgba(26, 11, 46, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 20px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+.quick-item:hover {
+    background: linear-gradient(135deg, #c084fc, #a855f7);
+    transform: translateY(-2px);
+    border-color: transparent;
+}
+
+.quick-icon {
+    font-size: 20px;
+}
+
+/* ===== СЕКЦИИ ЧИТОВ ===== */
+.cheats-section {
+    padding: 80px 0;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.1);
+    position: relative;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(45deg, #fff, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-badge {
+    background: linear-gradient(135deg, #c084fc, #a855f7);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cheats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.cheat-card {
+    background: rgba(26, 11, 46, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    border-radius: 20px;
+    padding: 25px;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.cheat-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #c084fc, #a855f7, #7e22ce);
+    border-radius: 20px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.cheat-card:hover::before {
+    opacity: 0.3;
+}
+
+.cheat-card:hover {
+    transform: translateY(-5px);
+}
+
+.cheat-card.large {
+    grid-column: 1 / -1;
+}
+
+.cheat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.cheat-game {
+    font-size: 14px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cheat-badge {
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cheat-badge.hot {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.cheat-badge.new {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.cheat-badge.top {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: white;
+}
+
+.cheat-title {
+    font-size: 26px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.cheat-description {
+    color: #94a3b8;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cheat-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.feature-tag {
+    background: rgba(168, 85, 247, 0.1);
+    color: #c084fc;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cheat-meta {
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cheat-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cheat-status {
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.status-working {
+    color: #10b981;
+}
+
+.cheat-download {
+    background: linear-gradient(135deg, #c084fc, #a855f7);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cheat-download:hover {
+    background: linear-gradient(135deg, #a855f7, #7e22ce);
+    transform: scale(1.05);
+}
+
+/* ===== ТАБЛИЦА ЧИТОВ ===== */
+.all-cheats {
+    padding: 80px 0;
+    background: #0f0b1a;
+}
+
+.cheats-table {
+    background: rgba(26, 11, 46, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr 1fr 0.5fr;
+    padding: 20px;
+    background: rgba(168, 85, 247, 0.1);
+    font-weight: 600;
+    color: #cbd5e1;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr 1fr 0.5fr;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.1);
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.table-row:hover {
+    background: rgba(168, 85, 247, 0.05);
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.working {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+}
+
+.table-download {
+    background: none;
+    border: none;
+    color: #c084fc;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.table-download:hover {
+    transform: scale(1.2);
+    color: #a855f7;
+}
+
+/* ===== ПОДВАЛ ===== */
+.footer {
+    background: #0a0a0f;
+    padding: 60px 0 20px;
+    border-top: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: 900;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(45deg, #c084fc, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    color: #94a3b8;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-links h4 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-links a:hover {
+    color: #c084fc;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(168, 85, 247, 0.1);
+    color: #64748b;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 70px;
+    }
+    
+    .cheats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: rgba(26, 11, 46, 0.98);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: left 0.3s;
+        z-index: 999;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .hero-title {
+        font-size: 45px;
+    }
+    
+    .hero-subtitle {
+        font-size: 22px;
+    }
+    
+    .hero-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .cheats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .quick-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .quick-item {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .table-header, .table-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .table-header {
+        display: none;
+    }
+    
+    .table-row {
+        text-align: center;
+    }
+    
+    .section-title {
+        font-size: 32px;
+    }
+}
+
+/* ===== АНИМАЦИИ ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cheat-card {
+    animation: fadeIn 0.6s ease-out forwards;
+    opacity: 0;
+}
+
+.cheat-card:nth-child(1) { animation-delay: 0.1s; }
+.cheat-card:nth-child(2) { animation-delay: 0.2s; }
+.cheat-card:nth-child(3) { animation-delay: 0.3s; }
+.cheat-card:nth-child(4) { animation-delay: 0.4s; }
+.cheat-card:nth-child(5) { animation-delay: 0.5s; }

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - FunnyCheats</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a0b2e 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Анимированный фон */
+        .animated-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+        
+        .gradient-circle {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            animation: pulse 8s infinite;
+        }
+        
+        .circle1 {
+            width: 500px;
+            height: 500px;
+            background: #c084fc;
+            top: -100px;
+            right: -100px;
+            animation-delay: 0s;
+        }
+        
+        .circle2 {
+            width: 600px;
+            height: 600px;
+            background: #a855f7;
+            bottom: -200px;
+            left: -200px;
+            animation-delay: 2s;
+        }
+        
+        .circle3 {
+            width: 400px;
+            height: 400px;
+            background: #7e22ce;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: 4s;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.3;
+            }
+            50% {
+                transform: scale(1.2);
+                opacity: 0.5;
+            }
+        }
+        
+        /* Контейнер с контентом */
+        .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 600px;
+            padding: 40px 20px;
+            background: rgba(26, 11, 46, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 30px;
+            margin: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* 404 номер */
+        .error-number {
+            font-size: 180px;
+            font-weight: 900;
+            font-family: 'Playfair Display', serif;
+            line-height: 1;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #fff, #c084fc, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glow 3s infinite;
+            position: relative;
+        }
+        
+        .error-number::before {
+            content: '404';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #c084fc, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: blur(20px);
+            opacity: 0.5;
+            z-index: -1;
+        }
+        
+        @keyframes glow {
+            0%, 100% {
+                text-shadow: 0 0 20px rgba(192, 132, 252, 0.3);
+            }
+            50% {
+                text-shadow: 0 0 40px rgba(168, 85, 247, 0.5);
+            }
+        }
+        
+        /* Текст ошибки */
+        .error-title {
+            font-size: 32px;
+            font-weight: 800;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .error-text {
+            font-size: 16px;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        /* Прогресс бар (шутка про загрузку 404) */
+        .error-progress {
+            max-width: 300px;
+            margin: 0 auto 30px;
+        }
+        
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            color: #94a3b8;
+            font-size: 14px;
+            margin-bottom: 8px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(90deg, #c084fc, #a855f7);
+            border-radius: 10px;
+            animation: loading 2s infinite;
+        }
+        
+        @keyframes loading {
+            0% {
+                width: 20%;
+                margin-left: 0;
+            }
+            50% {
+                width: 60%;
+                margin-left: 20%;
+            }
+            100% {
+                width: 20%;
+                margin-left: 80%;
+            }
+        }
+        
+        /* Кнопки */
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 15px;
+            font-family: 'Montserrat', sans-serif;
+            text-decoration: none;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #c084fc, #a855f7);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #a855f7, #7e22ce);
+            transform: scale(1.05);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid rgba(168, 85, 247, 0.5);
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(168, 85, 247, 0.2);
+            transform: scale(1.05);
+        }
+        
+        /* Список популярных читов */
+        .popular-cheats {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(168, 85, 247, 0.3);
+        }
+        
+        .popular-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #cbd5e1;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .cheats-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        .cheat-tag {
+            background: rgba(168, 85, 247, 0.1);
+            color: #c084fc;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .cheat-tag:hover {
+            background: rgba(168, 85, 247, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        /* Мемный текст */
+        .meme-text {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #64748b;
+            font-style: italic;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .error-number {
+                font-size: 120px;
+            }
+            
+            .error-title {
+                font-size: 24px;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="gradient-circle circle1"></div>
+        <div class="gradient-circle circle2"></div>
+        <div class="gradient-circle circle3"></div>
+    </div>
+    
+    <div class="container">
+        <div class="error-number">404</div>
+        <h1 class="error-title">Страница не найдена</h1>
+        <p class="error-text">
+            Кажется, ты забрел не туда...<br>
+            Но не переживай, все читы на месте!
+        </p>
+        
+        <div class="error-progress">
+            <div class="progress-label">
+                <span>Ищем страницу...</span>
+                <span>404%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+        
+        <div class="buttons">
+            <a href="/" class="btn btn-primary">
+                <span>🏠</span>
+                На главную
+            </a>
+            <a href="#popular" class="btn btn-secondary" onclick="showPopularCheats()">
+                <span>🎮</span>
+                Смотреть читы
+            </a>
+        </div>
+        
+        <div class="popular-cheats" id="popularCheats" style="display: none;">
+            <div class="popular-title">Популярные читы:</div>
+            <div class="cheats-list">
+                <span class="cheat-tag" onclick="window.location.href='/#rust'">MemeZida</span>
+                <span class="cheat-tag" onclick="window.location.href='/#roblox'">XenoNewUI</span>
+                <span class="cheat-tag" onclick="window.location.href='/#cs'">Skeet</span>
+                <span class="cheat-tag" onclick="window.location.href='/#launchers'">ExLoader</span>
+                <span class="cheat-tag" onclick="window.location.href='/#minecraft'">NewLauncher</span>
+                <span class="cheat-tag" onclick="window.location.href='/#rust'">Nymphis Beta</span>
+            </div>
+        </div>
+        
+        <div class="meme-text">
+            "Не 404, а Feature not found" © Разработчик
+        </div>
+    </div>
+    
+    <script>
+        function showPopularCheats() {
+            const popularDiv = document.getElementById('popularCheats');
+            if (popularDiv.style.display === 'none' || !popularDiv.style.display) {
+                popularDiv.style.display = 'block';
+            } else {
+                popularDiv.style.display = 'none';
+            }
+        }
+        
+        // Случайные шутки в консоль
+        console.log('%c🎮 404 | Ты нашел пасхалку!', 'color: #c084fc; font-size: 16px; font-weight: bold;');
+        console.log('%cНо чита тут нет, ищи на главной', 'color: #a855f7; font-size: 14px;');
+        
+        // Анимация при загрузке
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            container.style.opacity = '0';
+            setTimeout(() => {
+                container.style.transition = 'opacity 0.5s';
+                container.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
